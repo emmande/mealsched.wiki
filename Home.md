@@ -11,7 +11,10 @@ Project was coded using Streamlit and designed to be published using a small boa
 
 # Future Additions
 
-1. Dashboard - To provide insights on meals taken
+1. Dashboard - WIP
+
+![image](https://github.com/user-attachments/assets/7f13416b-e7ee-4729-8db1-8b3d71e8d92d)
+
 2. LLM + RAG using LangChain. 
 > * Allow summarize food intake based on dish and their ingredients.
 > * Recommend recipe based on available food stocks
